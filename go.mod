@@ -3,7 +3,7 @@ module github.com/RedHatInsights/http-test-services
 go 1.26.5
 
 require (
-	github.com/coder/websocket v1.8.16
+	github.com/coder/websocket v1.8.17
 	google.golang.org/grpc v1.85.1
 	google.golang.org/protobuf v1.36.12
 )
